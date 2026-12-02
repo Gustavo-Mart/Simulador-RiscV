@@ -1,0 +1,622 @@
+
+teste.elf:	file format elf32-littleriscv
+
+Disassembly of section .text:
+
+00000000 <_start>:
+       0:      	auipc	ra, 0x0
+       4:      	jalr	ra, 0xc(ra) <main>
+       8:      	ebreak
+
+0000000c <main>:
+       c:      	addi	sp, sp, -0x10
+      10:      	sw	ra, 0xc(sp)
+      14:      	sw	s0, 0x8(sp)
+      18:      	sw	s1, 0x4(sp)
+      1c:      	addi	a0, zero, 0x0
+      20:      	lui	s0, 0x1
+      24:      	addi	s0, s0, 0x1bc
+      28:      	addi	a1, zero, 0x20
+      2c:      	addi	a2, s0, 0x10
+      30:      	addi	a3, zero, 0xa
+
+00000034 <.L0 >:
+      34:      	slli	a4, a0, 0x3
+      38:      	slli	a5, a0, 0x5
+      3c:      	add	a4, a5, a4
+      40:      	add	a4, a4, s0
+      44:      	addi	a4, a4, 0x38
+      48:      	addi	a5, a2, 0x0
+      4c:      	sb	a1, 0x0(a5)
+      50:      	addi	a5, a5, 0x1
+      54:      	bne	a5, a4, 0x4c <.L0 +0x18>
+      58:      	addi	a0, a0, 0x1
+      5c:      	addi	a2, a2, 0x28
+      60:      	bne	a0, a3, 0x34 <.L0 >
+      64:      	addi	a3, s0, 0x10
+      68:      	lui	a0, 0x1
+      6c:      	addi	a0, a0, 0xd2
+      70:      	addi	a2, zero, 0x54
+      74:      	addi	a1, s0, 0x2d
+
+00000078 <.L0 >:
+      78:      	sb	a2, 0x0(a3)
+      7c:      	lbu	a2, 0x0(a0)
+      80:      	addi	a4, a3, 0x1
+      84:      	addi	a0, a0, 0x1
+      88:      	addi	a3, a4, 0x0
+      8c:      	bne	a4, a1, 0x78 <.L0 >
+      90:      	addi	a0, s0, 0x10
+      94:      	lui	a1, 0x80
+      98:      	addi	a2, a1, 0x190
+
+0000009c <.L0 >:
+      9c:      	lw	a3, 0x0(a0)
+      a0:      	sw	a3, 0x0(a1)
+      a4:      	addi	a1, a1, 0x4
+      a8:      	addi	a0, a0, 0x4
+      ac:      	bne	a1, a2, 0x9c <.L0 >
+      b0:      	lui	s1, 0x1
+      b4:      	addi	s1, s1, 0x194
+      b8:      	lw	a0, 0x0(s1)
+      bc:      	auipc	ra, 0x0
+      c0:      	jalr	ra, 0x2bc(ra) <soma_ate>
+
+000000c4 <.L0 >:
+      c4:      	addi	a1, a0, 0x0
+      c8:      	lui	a0, 0x1
+      cc:      	addi	a0, a0, 0xf7
+      d0:      	addi	a2, zero, 0x37
+      d4:      	auipc	ra, 0x0
+      d8:      	jalr	ra, 0x154(ra) <resultado>
+
+000000dc <.L0 >:
+      dc:      	auipc	ra, 0x0
+      e0:      	jalr	ra, 0x2d8(ra) <ordenar_e_conferir>
+
+000000e4 <.L0 >:
+      e4:      	addi	a1, a0, 0x0
+      e8:      	lui	a0, 0x1
+      ec:      	addi	a0, a0, 0xae
+      f0:      	addi	a2, zero, 0x2b
+      f4:      	auipc	ra, 0x0
+      f8:      	jalr	ra, 0x134(ra) <resultado>
+
+000000fc <.L0 >:
+      fc:      	lw	a0, 0x0(s1)
+     100:      	auipc	ra, 0x0
+     104:      	jalr	ra, 0x354(ra) <fib>
+
+00000108 <.L0 >:
+     108:      	addi	a1, a0, 0x0
+     10c:      	lui	a0, 0x1
+     110:      	addi	a0, a0, 0x102
+     114:      	addi	a2, zero, 0x37
+     118:      	auipc	ra, 0x0
+     11c:      	jalr	ra, 0x110(ra) <resultado>
+
+00000120 <.L0 >:
+     120:      	auipc	ra, 0x0
+     124:      	jalr	ra, 0x394(ra) <testar_popcnt>
+
+00000128 <.L0 >:
+     128:      	addi	a1, a0, 0x0
+     12c:      	lui	a0, 0x1
+     130:      	addi	a0, a0, 0xa0
+     134:      	addi	a2, zero, 0x38
+     138:      	auipc	ra, 0x0
+     13c:      	jalr	ra, 0xf0(ra) <resultado>
+
+00000140 <.L0 >:
+     140:      	auipc	ra, 0x0
+     144:      	jalr	ra, 0x400(ra) <contar_vogais>
+
+00000148 <.L0 >:
+     148:      	addi	a1, a0, 0x0
+     14c:      	lui	a0, 0x1
+     150:      	addi	a0, a0, 0xa7
+     154:      	addi	a2, zero, 0xc
+     158:      	auipc	ra, 0x0
+     15c:      	jalr	ra, 0xd0(ra) <resultado>
+
+00000160 <.L0 >:
+     160:      	auipc	ra, 0x0
+     164:      	jalr	ra, 0x45c(ra) <esperar_interrupcao>
+
+00000168 <.L0 >:
+     168:      	addi	a1, a0, 0x0
+     16c:      	lui	a0, 0x1
+     170:      	addi	a0, a0, 0xbd
+     174:      	addi	a2, zero, 0x1
+     178:      	auipc	ra, 0x0
+     17c:      	jalr	ra, 0xb0(ra) <resultado>
+
+00000180 <.L0 >:
+     180:      	lw	a0, 0x4(s1)
+     184:      	lui	a1, 0x1
+     188:      	addi	a1, a1, 0x10a
+     18c:      	addi	a1, a1, 0x1
+
+00000190 <.L0 >:
+     190:      	slli	a2, a0, 0x3
+     194:      	slli	a0, a0, 0x5
+     198:      	add	a0, a0, a2
+
+0000019c <.L0 >:
+     19c:      	add	a2, a0, s0
+
+000001a0 <.L0 >:
+     1a0:      	addi	a0, a2, 0x38
+
+000001a4 <.L0 >:
+     1a4:      	addi	a2, a2, 0x43
+     1a8:      	addi	a3, zero, 0x41
+     1ac:      	sb	a3, 0x0(a0)
+     1b0:      	lbu	a3, 0x0(a1)
+     1b4:      	addi	a0, a0, 0x1
+     1b8:      	addi	a1, a1, 0x1
+     1bc:      	bne	a0, a2, 0x1ac <.L0 +0x8>
+
+000001c0 <.L0 >:
+     1c0:      	lw	a1, 0x8(s0)
+     1c4:      	auipc	ra, 0x0
+     1c8:      	jalr	ra, 0x428(ra) <escrever_numero>
+
+000001cc <.L0 >:
+     1cc:      	addi	a1, zero, 0x2f
+     1d0:      	sb	a1, 0x0(a0)
+     1d4:      	lw	a1, 0xc(s0)
+     1d8:      	addi	a0, a0, 0x1
+     1dc:      	auipc	ra, 0x0
+     1e0:      	jalr	ra, 0x410(ra) <escrever_numero>
+
+000001e4 <.L0 >:
+     1e4:      	addi	a0, s0, 0x10
+     1e8:      	lui	a1, 0x80
+     1ec:      	addi	a2, a1, 0x190
+
+000001f0 <.L0 >:
+     1f0:      	lw	a3, 0x0(a0)
+     1f4:      	sw	a3, 0x0(a1)
+     1f8:      	addi	a1, a1, 0x4
+     1fc:      	addi	a0, a0, 0x4
+     200:      	bne	a1, a2, 0x1f0 <.L0 >
+     204:      	lw	a0, 0x8(s0)
+     208:      	lw	a1, 0xc(s0)
+     20c:      	xor	a0, a0, a1
+     210:      	sltu	a0, zero, a0
+     214:      	lw	ra, 0xc(sp)
+     218:      	lw	s0, 0x8(sp)
+     21c:      	lw	s1, 0x4(sp)
+     220:      	addi	sp, sp, 0x10
+     224:      	jalr	zero, 0x0(ra)
+
+00000228 <resultado>:
+     228:      	addi	sp, sp, -0x20
+     22c:      	sw	ra, 0x1c(sp)
+     230:      	sw	s0, 0x18(sp)
+     234:      	sw	s1, 0x14(sp)
+     238:      	sw	s2, 0x10(sp)
+     23c:      	sw	s3, 0xc(sp)
+     240:      	sw	s4, 0x8(sp)
+     244:      	sw	s5, 0x4(sp)
+     248:      	sw	s6, 0x0(sp)
+     24c:      	addi	s1, a2, 0x0
+     250:      	addi	s2, a1, 0x0
+     254:      	addi	s3, a0, 0x0
+     258:      	lui	s4, 0x1
+     25c:      	addi	s4, s4, 0x1bc
+     260:      	lui	s5, 0x1
+     264:      	lw	a1, 0xc(s4)
+     268:      	lw	s6, 0x198(s5)
+     26c:      	addi	a1, a1, 0x1
+
+00000270 <.L0 >:
+     270:      	slli	a0, s6, 0x3
+     274:      	slli	a2, s6, 0x5
+
+00000278 <.L0 >:
+     278:      	sw	a1, 0xc(s4)
+
+0000027c <.L0 >:
+     27c:      	add	a0, a2, a0
+     280:      	add	a0, s4, a0
+     284:      	addi	s0, a0, 0x10
+
+00000288 <.L0 >:
+     288:      	addi	a0, s0, 0x0
+     28c:      	auipc	ra, 0x0
+     290:      	jalr	ra, 0x360(ra) <escrever_numero>
+
+00000294 <.L0 >:
+     294:      	addi	a1, zero, 0x20
+     298:      	sb	a1, 0x0(a0)
+
+0000029c <.L0 >:
+     29c:      	lbu	a3, 0x0(s3)
+
+000002a0 <.L0 >:
+     2a0:      	addi	a2, a0, 0x1
+
+000002a4 <.L0 >:
+     2a4:      	beq	a3, zero, 0x2c0 <.L0 >
+     2a8:      	addi	s3, s3, 0x1
+     2ac:      	sb	a3, 0x0(a2)
+     2b0:      	lbu	a3, 0x0(s3)
+     2b4:      	addi	a2, a2, 0x1
+     2b8:      	addi	s3, s3, 0x1
+     2bc:      	bne	a3, zero, 0x2ac <.L0 +0x8>
+
+000002c0 <.L0 >:
+     2c0:      	addi	a3, zero, 0x3d
+
+000002c4 <.L0 >:
+     2c4:      	addi	a0, a2, 0x3
+     2c8:      	sb	a1, 0x0(a2)
+     2cc:      	sb	a3, 0x1(a2)
+     2d0:      	sb	a1, 0x2(a2)
+     2d4:      	addi	a1, s2, 0x0
+     2d8:      	auipc	ra, 0x0
+     2dc:      	jalr	ra, 0x314(ra) <escrever_numero>
+
+000002e0 <.L0 >:
+     2e0:      	bne	s2, s1, 0x2fc <.L0 +0x1c>
+     2e4:      	lw	a0, 0x8(s4)
+     2e8:      	addi	a0, a0, 0x1
+     2ec:      	sw	a0, 0x8(s4)
+     2f0:      	lui	a1, 0x1
+     2f4:      	addi	a1, a1, 0xef
+     2f8:      	jal	zero, 0x304 <.L0 >
+     2fc:      	lui	a1, 0x1
+     300:      	addi	a1, a1, 0xc9
+
+00000304 <.L0 >:
+     304:      	lbu	a0, 0x0(a1)
+     308:      	beq	a0, zero, 0x328 <.L0 >
+
+0000030c <.L0 >:
+     30c:      	addi	a2, s0, 0x21
+
+00000310 <.L0 >:
+     310:      	addi	a1, a1, 0x1
+     314:      	sb	a0, 0x0(a2)
+     318:      	lbu	a0, 0x0(a1)
+     31c:      	addi	a2, a2, 0x1
+     320:      	addi	a1, a1, 0x1
+     324:      	bne	a0, zero, 0x314 <.L0 +0x4>
+
+00000328 <.L0 >:
+     328:      	addi	s6, s6, 0x1
+     32c:      	addi	s4, s4, 0x10
+     330:      	sw	s6, 0x198(s5)
+     334:      	lui	a0, 0x80
+     338:      	addi	a1, a0, 0x190
+
+0000033c <.L0 >:
+     33c:      	lw	a2, 0x0(s4)
+     340:      	sw	a2, 0x0(a0)
+     344:      	addi	a0, a0, 0x4
+     348:      	addi	s4, s4, 0x4
+     34c:      	bne	a0, a1, 0x33c <.L0 >
+     350:      	lw	ra, 0x1c(sp)
+     354:      	lw	s0, 0x18(sp)
+     358:      	lw	s1, 0x14(sp)
+     35c:      	lw	s2, 0x10(sp)
+     360:      	lw	s3, 0xc(sp)
+     364:      	lw	s4, 0x8(sp)
+     368:      	lw	s5, 0x4(sp)
+     36c:      	lw	s6, 0x0(sp)
+     370:      	addi	sp, sp, 0x20
+     374:      	jalr	zero, 0x0(ra)
+
+00000378 <soma_ate>:
+     378:      	addi	sp, sp, -0x10
+     37c:      	sw	zero, 0xc(sp)
+
+00000380 <.L0 >:
+     380:      	bge	zero, a0, 0x3a8 <.L0 +0x28>
+     384:      	sub	a0, zero, a0
+     388:      	addi	a1, zero, 0x1
+     38c:      	addi	a2, zero, 0x1
+     390:      	lw	a3, 0xc(sp)
+     394:      	add	a3, a2, a3
+     398:      	addi	a2, a2, 0x1
+     39c:      	add	a4, a0, a2
+     3a0:      	sw	a3, 0xc(sp)
+     3a4:      	bne	a4, a1, 0x390 <.L0 +0x10>
+     3a8:      	lw	a0, 0xc(sp)
+     3ac:      	addi	sp, sp, 0x10
+     3b0:      	jalr	zero, 0x0(ra)
+
+000003b4 <ordenar_e_conferir>:
+     3b4:      	addi	a1, zero, 0x0
+     3b8:      	addi	a2, zero, 0x7
+     3bc:      	lui	a0, 0x1
+     3c0:      	addi	a0, a0, 0x140
+     3c4:      	addi	a3, zero, 0x8
+     3c8:      	addi	a4, a0, 0x4
+     3cc:      	addi	a5, zero, 0x7
+
+000003d0 <.L0 >:
+     3d0:      	beq	a1, a2, 0x41c <.L0 +0x24>
+     3d4:      	sltiu	a6, a5, 0x1
+     3d8:      	add	a7, a5, a6
+     3dc:      	lw	a6, 0x0(a0)
+     3e0:      	slli	a7, a7, 0x2
+     3e4:      	add	a7, a0, a7
+     3e8:      	addi	a7, a7, 0x4
+     3ec:      	addi	t0, a4, 0x0
+     3f0:      	lw	t1, 0x0(t0)
+     3f4:      	bge	t1, a6, 0x404 <.L0 +0xc>
+
+000003f8 <.L0 >:
+     3f8:      	sw	t1, -0x4(t0)
+     3fc:      	sw	a6, 0x0(t0)
+     400:      	jal	zero, 0x408 <.L0 +0x10>
+     404:      	addi	a6, t1, 0x0
+     408:      	addi	t0, t0, 0x4
+     40c:      	bne	t0, a7, 0x3f0 <.L0 +0x20>
+     410:      	addi	a1, a1, 0x1
+     414:      	addi	a5, a5, -0x1
+     418:      	bne	a1, a3, 0x3d0 <.L0 >
+     41c:      	addi	a2, a0, 0x4
+     420:      	addi	a1, zero, 0x8
+
+00000424 <.L0 >:
+     424:      	addi	a1, a1, -0x1
+     428:      	beq	a1, zero, 0x444 <.L0 +0x20>
+     42c:      	lw	a3, -0x4(a2)
+     430:      	lw	a4, 0x0(a2)
+     434:      	addi	a2, a2, 0x4
+     438:      	bge	a4, a3, 0x424 <.L0 >
+     43c:      	addi	a0, zero, 0x0
+     440:      	jalr	zero, 0x0(ra)
+     444:      	lw	a1, 0x0(a0)
+     448:      	lw	a0, 0x1c(a0)
+     44c:      	add	a0, a0, a1
+     450:      	jalr	zero, 0x0(ra)
+
+00000454 <fib>:
+     454:      	addi	sp, sp, -0x10
+     458:      	sw	ra, 0xc(sp)
+     45c:      	sw	s0, 0x8(sp)
+     460:      	sw	s1, 0x4(sp)
+     464:      	sw	s2, 0x0(sp)
+     468:      	addi	s0, zero, 0x0
+     46c:      	addi	a1, zero, 0x2
+     470:      	blt	a0, a1, 0x498 <.L0 +0x10>
+     474:      	addi	s1, zero, 0x3
+     478:      	addi	s2, a0, 0x0
+     47c:      	addi	a0, a0, -0x1
+     480:      	auipc	ra, 0x0
+     484:      	jalr	ra, -0x2c(ra) <fib>
+
+00000488 <.L0 >:
+     488:      	addi	a1, a0, 0x0
+     48c:      	addi	a0, s2, -0x2
+     490:      	add	s0, a1, s0
+     494:      	bltu	s1, s2, 0x478 <fib+0x24>
+     498:      	add	a0, a0, s0
+     49c:      	lw	ra, 0xc(sp)
+     4a0:      	lw	s0, 0x8(sp)
+     4a4:      	lw	s1, 0x4(sp)
+     4a8:      	lw	s2, 0x0(sp)
+     4ac:      	addi	sp, sp, 0x10
+     4b0:      	jalr	zero, 0x0(ra)
+
+000004b4 <testar_popcnt>:
+     4b4:      	addi	sp, sp, -0x20
+     4b8:      	sw	ra, 0x1c(sp)
+     4bc:      	sw	s0, 0x18(sp)
+     4c0:      	sw	s1, 0x14(sp)
+     4c4:      	sw	s2, 0x10(sp)
+     4c8:      	sw	s3, 0xc(sp)
+     4cc:      	sw	s4, 0x8(sp)
+     4d0:      	addi	s0, zero, 0x0
+     4d4:      	addi	s3, zero, 0x6
+     4d8:      	lui	s4, 0x1
+     4dc:      	addi	s4, s4, 0x160
+
+000004e0 <.L0 >:
+     4e0:      	lw	s2, 0x0(s4)
+     4e4:      	addi	a0, s2, 0x0
+     4e8:      	auipc	ra, 0x0
+     4ec:      	jalr	ra, 0x18c(ra) <popcnt>
+
+000004f0 <.L0 >:
+     4f0:      	addi	s1, a0, 0x0
+     4f4:      	addi	a0, s2, 0x0
+     4f8:      	auipc	ra, 0x0
+     4fc:      	jalr	ra, 0x184(ra) <popcnt_software>
+
+00000500 <.L0 >:
+     500:      	bne	s1, a0, 0x518 <.L0 +0x18>
+     504:      	add	s0, s1, s0
+     508:      	addi	s3, s3, -0x1
+     50c:      	addi	s4, s4, 0x4
+     510:      	bne	s3, zero, 0x4e0 <.L0 >
+     514:      	jal	zero, 0x51c <.L0 +0x1c>
+     518:      	addi	s0, zero, -0x1
+     51c:      	addi	a0, s0, 0x0
+     520:      	lw	ra, 0x1c(sp)
+     524:      	lw	s0, 0x18(sp)
+     528:      	lw	s1, 0x14(sp)
+     52c:      	lw	s2, 0x10(sp)
+     530:      	lw	s3, 0xc(sp)
+     534:      	lw	s4, 0x8(sp)
+     538:      	addi	sp, sp, 0x20
+     53c:      	jalr	zero, 0x0(ra)
+
+00000540 <contar_vogais>:
+     540:      	lui	a0, 0x1
+     544:      	lbu	a0, 0x178(a0)
+     548:      	lui	a1, 0x1
+     54c:      	addi	a1, a1, 0x19c
+     550:      	addi	a2, zero, 0x0
+     554:      	beq	a0, zero, 0x578 <contar_vogais+0x38>
+     558:      	lui	a3, 0x1
+     55c:      	addi	a3, a3, 0x178
+     560:      	add	a4, a1, a2
+     564:      	sb	a0, 0x0(a4)
+     568:      	add	a0, a3, a2
+     56c:      	lbu	a0, 0x1(a0)
+     570:      	addi	a2, a2, 0x1
+     574:      	bne	a0, zero, 0x560 <contar_vogais+0x20>
+     578:      	addi	a0, zero, 0x0
+     57c:      	add	a3, a1, a2
+     580:      	addi	a2, zero, 0x14
+     584:      	sb	zero, 0x0(a3)
+     588:      	lui	a3, 0x104
+     58c:      	addi	a3, a3, 0x111
+     590:      	lbu	a4, 0x0(a1)
+     594:      	addi	a5, a4, -0x61
+     598:      	bltu	a2, a5, 0x5b4 <.L0 +0xc>
+     59c:      	srl	a5, a3, a5
+     5a0:      	andi	a5, a5, 0x1
+     5a4:      	beq	a5, zero, 0x5b4 <.L0 +0xc>
+
+000005a8 <.L0 >:
+     5a8:      	addi	a0, a0, 0x1
+     5ac:      	addi	a1, a1, 0x1
+     5b0:      	jal	zero, 0x590 <contar_vogais+0x50>
+     5b4:      	bne	a4, zero, 0x5ac <.L0 +0x4>
+     5b8:      	jalr	zero, 0x0(ra)
+
+000005bc <esperar_interrupcao>:
+     5bc:      	lui	a1, 0x1
+     5c0:      	lw	a0, 0x1bc(a1)
+     5c4:      	lui	a3, 0x18
+     5c8:      	addi	a3, a3, 0x69f
+
+000005cc <.L0 >:
+     5cc:      	lw	a2, 0x1bc(a1)
+     5d0:      	bne	a2, a0, 0x5e0 <.L0 +0x14>
+     5d4:      	addi	a4, a3, 0x0
+     5d8:      	addi	a3, a3, -0x1
+     5dc:      	bne	a4, zero, 0x5cc <.L0 >
+     5e0:      	xor	a0, a2, a0
+     5e4:      	sltu	a0, zero, a0
+     5e8:      	jalr	zero, 0x0(ra)
+
+000005ec <escrever_numero>:
+     5ec:      	bge	a1, zero, 0x600 <escrever_numero+0x14>
+     5f0:      	addi	a2, zero, 0x2d
+     5f4:      	sb	a2, 0x0(a0)
+     5f8:      	addi	a0, a0, 0x1
+     5fc:      	sub	a1, zero, a1
+     600:      	addi	a2, zero, 0x0
+     604:      	addi	a7, zero, 0x0
+     608:      	lui	a3, 0x1
+     60c:      	addi	a3, a3, 0x118
+     610:      	addi	a4, zero, 0x9
+     614:      	addi	a5, zero, 0xa
+     618:      	addi	a6, zero, 0x30
+     61c:      	slli	t0, a2, 0x2
+     620:      	add	t0, a3, t0
+     624:      	lw	t1, 0x0(t0)
+
+00000628 <.L0 >:
+     628:      	bge	a1, t1, 0x634 <.L0 +0xc>
+     62c:      	addi	t0, zero, 0x30
+     630:      	jal	zero, 0x644 <.L0 +0x1c>
+     634:      	addi	t0, zero, 0x30
+     638:      	sub	a1, a1, t1
+     63c:      	addi	t0, t0, 0x1
+     640:      	bge	a1, t1, 0x638 <.L0 +0x10>
+     644:      	beq	a2, a4, 0x65c <.L0 +0x34>
+     648:      	bne	a7, zero, 0x65c <.L0 +0x34>
+     64c:      	andi	a7, t0, 0xff
+     650:      	bne	a7, a6, 0x65c <.L0 +0x34>
+     654:      	addi	a7, zero, 0x0
+     658:      	jal	zero, 0x668 <.L0 +0x40>
+     65c:      	sb	t0, 0x0(a0)
+     660:      	addi	a0, a0, 0x1
+     664:      	addi	a7, zero, 0x1
+     668:      	addi	a2, a2, 0x1
+     66c:      	bne	a2, a5, 0x61c <escrever_numero+0x30>
+     670:      	jalr	zero, 0x0(ra)
+
+00000674 <popcnt>:
+     674:      	cpop	a0, a0
+     678:      	jalr	zero, 0x0(ra)
+
+0000067c <popcnt_software>:
+     67c:      	addi	a1, zero, 0x0
+     680:      	beq	a0, zero, 0x694 <popcnt_software+0x18>
+     684:      	andi	a2, a0, 0x1
+     688:      	srli	a0, a0, 0x1
+     68c:      	add	a1, a1, a2
+     690:      	bne	a0, zero, 0x684 <popcnt_software+0x8>
+     694:      	addi	a0, a1, 0x0
+     698:      	jalr	zero, 0x0(ra)
+
+Disassembly of section .tratador:
+
+00001000 <tratador>:
+    1000:      	addi	sp, sp, -0x20
+    1004:      	sw	a0, 0x1c(sp)
+    1008:      	sw	a1, 0x18(sp)
+    100c:      	sw	a2, 0x14(sp)
+    1010:      	sw	a3, 0x10(sp)
+    1014:      	sw	a4, 0xc(sp)
+    1018:      	lui	a0, 0xa0
+    101c:      	lw	a1, -0x400(a0)
+    1020:      	andi	a3, a1, 0x1
+    1024:      	lui	a2, 0x1
+    1028:      	addi	a2, a2, 0x1bc
+    102c:      	beq	a3, zero, 0x1064 <tratador+0x64>
+    1030:      	lw	a3, 0x0(a2)
+    1034:      	addi	a3, a3, 0x1
+    1038:      	sw	a3, 0x0(a2)
+    103c:      	lw	a3, 0x0(a2)
+    1040:      	andi	a3, a3, 0x3
+    1044:      	lui	a4, 0x1
+    1048:      	addi	a4, a4, 0x9c
+    104c:      	add	a3, a4, a3
+    1050:      	lbu	a3, 0x0(a3)
+    1054:      	sb	a3, 0x19f(a2)
+    1058:      	lw	a3, 0x19c(a2)
+    105c:      	lui	a4, 0x80
+    1060:      	sw	a3, 0x18c(a4)
+    1064:      	andi	a3, a1, 0x2
+    1068:      	beq	a3, zero, 0x107c <tratador+0x7c>
+    106c:      	lw	a3, 0x4(a2)
+    1070:      	addi	a3, a3, 0x1
+    1074:      	sw	a3, 0x4(a2)
+    1078:      	lw	zero, -0x3f0(a0)
+    107c:      	sw	a1, -0x400(a0)
+    1080:      	lw	a0, 0x1c(sp)
+    1084:      	lw	a1, 0x18(sp)
+    1088:      	lw	a2, 0x14(sp)
+    108c:      	lw	a3, 0x10(sp)
+    1090:      	lw	a4, 0xc(sp)
+    1094:      	addi	sp, sp, 0x20
+    1098:      	mret
+
+Endereços das funções e variáveis (llvm-nm):
+00000000 T _start
+0000000c T main
+00000228 t resultado
+00000378 t soma_ate
+000003b4 t ordenar_e_conferir
+00000454 t fib
+000004b4 t testar_popcnt
+00000540 t contar_vogais
+000005bc t esperar_interrupcao
+000005ec t escrever_numero
+00000674 t popcnt
+0000067c t popcnt_software
+00001000 T tratador
+0000109c r tratador.giro
+00001118 r escrever_numero.potencias
+00001140 D vetor
+00001160 D valores
+00001178 D frase
+00001194 d dez
+00001198 d linha_atual
+0000119c b copia
+000011bc b interrupcoes
+000011c0 b teclas
+000011c4 b aprovados
+000011c8 b total
+000011cc b tela

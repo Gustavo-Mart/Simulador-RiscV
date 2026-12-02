@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Simulador/Simulador.csproj" />
+  <Project Path="Simulator.core/Simulator.core.csproj" />
+  <Project Path="Simulator.test/Simulator.test.csproj" />
+</Solution>
